@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "campcraft",
+	"version": "${version}",
+	"name": "Campcraft",
+	"description": "Makes progression more intuitive, using the underused campfire block!",
+	"authors": [
+		"saltmel"
+	],
+	"contact": {
+		"sources": "https://github.com/saltedwatermelon"
+	},
+	"license": "ARR",
+	"icon": "assets/campcraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.sw.campcraft.Campcraft"
+		],
+		"fabric-datagen": [
+			"net.sw.campcraft.CampcraftDataGenerator"
+		],
+		"client": [
+			"net.sw.campcraft.CampcraftClient"
+		]
+	},
+	"mixins": [
+		"campcraft.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
